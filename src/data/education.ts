@@ -3,7 +3,7 @@ import { Education, Language } from "@/types";
 export const educationByLang: Record<Language, Education[]> = {
   id: [
     {
-      id: "unesa",
+      id: "Unesa",
       degree: "S1 Teknik Informatika",
       institution: "Universitas Negeri Surabaya",
       period: "2024 — Sekarang",
@@ -21,9 +21,9 @@ export const educationByLang: Record<Language, Education[]> = {
   ],
   en: [
     {
-      id: "unesa",
+      id: "Unesa",
       degree: "B.Sc. in Informatics",
-      institution: "Universitas Negeri Surabaya (PSDKU Magetan)",
+      institution: "Universitas Negeri Surabaya",
       period: "2024 — Present",
       description:
         "Focused on Software Engineering, data structures, and web as well as mobile application architecture.",
