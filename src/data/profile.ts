@@ -25,7 +25,7 @@ export const profileByLang: Record<Language, Profile> = {
     tagline:
       "Berawal dari latar belakang jaringan komputer, kini fokus mendalami rekayasa perangkat lunak untuk membangun aplikasi web dan mobile yang bersih serta terstruktur.",
     about: [
-      "Saya merupakan lulusan SMK Negeri Takeran jurusan Computer Network Engineering (Teknik Komputer dan Jaringan) yang kini melanjutkan studi S1 Teknik Informatika di Universitas Negeri Surabaya (PSDKU Magetan).",
+      "Saya merupakan lulusan SMK Negeri Takeran jurusan Computer Network Engineering (Teknik Komputer dan Jaringan) yang kini melanjutkan studi S1 Teknik Informatika di Universitas Negeri Surabaya.",
       "Berbekal pemahaman infrastruktur jaringan dari bangku SMK dan pengalaman praktik kerja lapangan, saat ini saya memfokuskan minat dan pengembangan diri di bidang Software Engineering—khususnya pengembangan aplikasi web full-stack dan mobile menggunakan arsitektur kode yang rapi serta mudah dipelihara.",
     ],
     avatarUrl: "/images/profile.jpg",
