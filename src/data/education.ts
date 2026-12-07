@@ -5,7 +5,7 @@ export const educationByLang: Record<Language, Education[]> = {
     {
       id: "unesa",
       degree: "S1 Teknik Informatika",
-      institution: "Universitas Negeri Surabaya (PSDKU Magetan)",
+      institution: "Universitas Negeri Surabaya",
       period: "2024 — Sekarang",
       description:
         "Berfokus pada pengembangan perangkat lunak (Software Engineering), struktur data, dan arsitektur aplikasi web maupun mobile.",
