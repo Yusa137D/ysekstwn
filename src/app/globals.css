@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #fafafa;
+  background-image:
+    linear-gradient(to right, #e4e4e7 1px, transparent 1px),
+    linear-gradient(to bottom, #e4e4e7 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: #09090b;
+  overflow-x: clip;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+html.dark body {
+  background-color: #09090b;
+  background-image:
+    linear-gradient(to right, #27272a 1px, transparent 1px),
+    linear-gradient(to bottom, #27272a 1px, transparent 1px);
+  color: #fafafa;
+}
+
+@layer utilities {
+  .card-3d {
+    @apply border-2 border-zinc-950 bg-white shadow-[4px_4px_0px_0px_#09090b] transition-all duration-150 sm:shadow-[5px_5px_0px_0px_#09090b] dark:border-zinc-200 dark:bg-zinc-950 dark:shadow-[4px_4px_0px_0px_#e4e4e7] sm:dark:shadow-[5px_5px_0px_0px_#e4e4e7];
+  }
+
+  .card-3d-hover {
+    @apply hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_0px_#09090b] sm:hover:shadow-[7px_7px_0px_0px_#09090b] dark:hover:shadow-[6px_6px_0px_0px_#e4e4e7] sm:dark:hover:shadow-[7px_7px_0px_0px_#e4e4e7];
+  }
+
+  .btn-3d-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-zinc-950 bg-zinc-950 px-5 py-2.5 text-sm font-semibold text-white shadow-[4px_4px_0px_0px_#71717a] transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[6px_6px_0px_0px_#71717a] active:translate-x-0.5 active:translate-y-0.5 active:shadow-none dark:border-zinc-100 dark:bg-zinc-100 dark:text-zinc-950 dark:shadow-[4px_4px_0px_0px_#71717a] dark:hover:shadow-[6px_6px_0px_0px_#71717a];
+  }
+
+  .btn-3d-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border-2 border-zinc-950 bg-white px-5 py-2.5 text-sm font-semibold text-zinc-950 shadow-[4px_4px_0px_0px_#09090b] transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:bg-zinc-50 hover:shadow-[6px_6px_0px_0px_#09090b] active:translate-x-0.5 active:translate-y-0.5 active:shadow-none dark:border-zinc-200 dark:bg-zinc-950 dark:text-zinc-100 dark:shadow-[4px_4px_0px_0px_#e4e4e7] dark:hover:bg-zinc-900 dark:hover:shadow-[6px_6px_0px_0px_#e4e4e7];
+  }
+}
